@@ -17,4 +17,5 @@ your content here....
 more content...
 
 ```
-3. Upload images [here](https://github.com/nininanaa/nininanaa.github.io/upload/hexo/source/images)
+1. Upload images [here](https://github.com/nininanaa/nininanaa.github.io/upload/hexo/source/images)
+1. [Markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
