@@ -1,5 +1,3 @@
-## How to create Post
-
 1. Create file [here](https://github.com/nininanaa/nininanaa.github.io/new/hexo/source/_posts)
 1. Give a name to your file, e.g. `mypost.md`, it will be the post url
 1. Paste following snippets
