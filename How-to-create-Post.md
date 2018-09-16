@@ -11,6 +11,8 @@
     your content here....
 
     ![](/images/court.jpg)
+    
+    {% post_link post-name custom-text %}
 
     <!--more-->
 
